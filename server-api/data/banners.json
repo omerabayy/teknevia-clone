@@ -1,0 +1,34 @@
+[
+  {
+    "id": "banner-1",
+    "title": "Denizin Tadını Çıkarın",
+    "subtitle": "Türkiye’nin en güzel koylarında tekne kiralayın",
+    "image": "https://picsum.photos/seed/teknevia-banner-1/1600/700",
+    "ctaText": "Tekneleri Keşfet",
+    "ctaLink": "/boats"
+  },
+  {
+    "id": "banner-2",
+    "title": "İstanbul Boğazı’nda Unutulmaz Anlar",
+    "subtitle": "Saatlik motoryat ve davet teknesi seçenekleri",
+    "image": "https://picsum.photos/seed/teknevia-banner-2/1600/700",
+    "ctaText": "Boğaz Tekneleri",
+    "ctaLink": "/boats?location=İstanbul Boğazı"
+  },
+  {
+    "id": "banner-3",
+    "title": "Mavi Yolculuk Başlıyor",
+    "subtitle": "Kabinli guletlerle Ege ve Akdeniz rotaları",
+    "image": "https://picsum.photos/seed/teknevia-banner-3/1600/700",
+    "ctaText": "Rotaları İncele",
+    "ctaLink": "/boats?category=mavi-yolculuk"
+  },
+  {
+    "id": "banner-4",
+    "title": "Yatta Evlilik Teklifi",
+    "subtitle": "Hayatınızın en özel anını denizde yaşayın",
+    "image": "https://picsum.photos/seed/teknevia-banner-4/1600/700",
+    "ctaText": "Paketi Gör",
+    "ctaLink": "/campaigns/yatta-evlilik-teklifi-paketi"
+  }
+]

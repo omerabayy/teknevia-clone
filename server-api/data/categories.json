@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cat-1",
+    "name": "Motoryat",
+    "slug": "motoryat",
+    "image": "https://picsum.photos/seed/teknevia-cat-1/600/400",
+    "boatCount": 10,
+    "description": "Konforlu ve hızlı motoryatlarla gün boyu deniz keyfi."
+  },
+  {
+    "id": "cat-2",
+    "name": "Gulet",
+    "slug": "gulet",
+    "image": "https://picsum.photos/seed/teknevia-cat-2/600/400",
+    "boatCount": 10,
+    "description": "Geleneksel ahşap guletlerle Ege ve Akdeniz koyları."
+  },
+  {
+    "id": "cat-3",
+    "name": "Yelkenli",
+    "slug": "yelkenli",
+    "image": "https://picsum.photos/seed/teknevia-cat-3/600/400",
+    "boatCount": 10,
+    "description": "Rüzgârın gücüyle sessiz ve özgür bir deneyim."
+  },
+  {
+    "id": "cat-4",
+    "name": "Sürat Teknesi",
+    "slug": "surat-teknesi",
+    "image": "https://picsum.photos/seed/teknevia-cat-4/600/400",
+    "boatCount": 10,
+    "description": "Adrenalin sevenler için hızlı sürat tekneleri."
+  },
+  {
+    "id": "cat-5",
+    "name": "Yat",
+    "slug": "yat",
+    "image": "https://picsum.photos/seed/teknevia-cat-5/600/400",
+    "boatCount": 10,
+    "description": "Lüks ve geniş yatlarla ayrıcalıklı bir gün."
+  },
+  {
+    "id": "cat-6",
+    "name": "Davet Teknesi",
+    "slug": "davet-teknesi",
+    "image": "https://picsum.photos/seed/teknevia-cat-6/600/400",
+    "boatCount": 10,
+    "description": "Düğün, nişan ve doğum günü organizasyonları için."
+  },
+  {
+    "id": "cat-7",
+    "name": "Tekne Turu",
+    "slug": "tekne-turu",
+    "image": "https://picsum.photos/seed/teknevia-cat-7/600/400",
+    "boatCount": 10,
+    "description": "Rehberli günlük tekne turları."
+  },
+  {
+    "id": "cat-8",
+    "name": "Mavi Yolculuk",
+    "slug": "mavi-yolculuk",
+    "image": "https://picsum.photos/seed/teknevia-cat-8/600/400",
+    "boatCount": 10,
+    "description": "Konaklamalı, kabinli mavi yolculuk rotaları."
+  },
+  {
+    "id": "cat-9",
+    "name": "Balık Tutma Teknesi",
+    "slug": "balik-tutma-teknesi",
+    "image": "https://picsum.photos/seed/teknevia-cat-9/600/400",
+    "boatCount": 10,
+    "description": "Ekipmanlı balık avı turları."
+  },
+  {
+    "id": "cat-10",
+    "name": "Houseboat",
+    "slug": "houseboat",
+    "image": "https://picsum.photos/seed/teknevia-cat-10/600/400",
+    "boatCount": 10,
+    "description": "Su üstünde ev konforunda konaklama."
+  }
+]

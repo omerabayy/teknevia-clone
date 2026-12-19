@@ -1,0 +1,47 @@
+[
+  {
+    "id": "camp-1",
+    "name": "Erken Rezervasyon Fırsatı",
+    "slug": "erken-rezervasyon-firsati",
+    "discount": 25,
+    "image": "https://picsum.photos/seed/teknevia-camp-1/1000/500",
+    "endsAt": "2027-02-28T00:00:00.000Z",
+    "description": "Erken Rezervasyon Fırsatı kapsamında seçili teknelerde %25 indirim. Kontenjan sınırlıdır."
+  },
+  {
+    "id": "camp-2",
+    "name": "Hafta İçi İndirimi",
+    "slug": "hafta-ici-indirimi",
+    "discount": 15,
+    "image": "https://picsum.photos/seed/teknevia-camp-2/1000/500",
+    "endsAt": "2027-03-28T00:00:00.000Z",
+    "description": "Hafta İçi İndirimi kapsamında seçili teknelerde %15 indirim. Kontenjan sınırlıdır."
+  },
+  {
+    "id": "camp-3",
+    "name": "Mavi Yolculuk Sezonu",
+    "slug": "mavi-yolculuk-sezonu",
+    "discount": 20,
+    "image": "https://picsum.photos/seed/teknevia-camp-3/1000/500",
+    "endsAt": "2027-04-28T00:00:00.000Z",
+    "description": "Mavi Yolculuk Sezonu kapsamında seçili teknelerde %20 indirim. Kontenjan sınırlıdır."
+  },
+  {
+    "id": "camp-4",
+    "name": "Boğaz Turu Kampanyası",
+    "slug": "bogaz-turu-kampanyasi",
+    "discount": 10,
+    "image": "https://picsum.photos/seed/teknevia-camp-4/1000/500",
+    "endsAt": "2027-05-28T00:00:00.000Z",
+    "description": "Boğaz Turu Kampanyası kapsamında seçili teknelerde %10 indirim. Kontenjan sınırlıdır."
+  },
+  {
+    "id": "camp-5",
+    "name": "Yatta Evlilik Teklifi Paketi",
+    "slug": "yatta-evlilik-teklifi-paketi",
+    "discount": 30,
+    "image": "https://picsum.photos/seed/teknevia-camp-5/1000/500",
+    "endsAt": "2027-06-28T00:00:00.000Z",
+    "description": "Yatta Evlilik Teklifi Paketi kapsamında seçili teknelerde %30 indirim. Kontenjan sınırlıdır."
+  }
+]

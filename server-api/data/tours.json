@@ -1,0 +1,362 @@
+[
+  {
+    "id": "tour-1",
+    "slug": "istanbul-bogazi-gun-batimi-turu",
+    "name": "İstanbul Boğazı Gün Batımı Turu",
+    "location": "İstanbul Boğazı",
+    "duration": "2 saat",
+    "price": 3350,
+    "priceUnit": "per_person",
+    "rating": 5,
+    "reviewCount": 123,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-1-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-1-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-1-3/800/600"
+    ],
+    "description": "İstanbul Boğazı Gün Batımı Turu: İstanbul Boğazı çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": false
+  },
+  {
+    "id": "tour-2",
+    "slug": "prens-adalari-tekne-turu",
+    "name": "Prens Adaları Tekne Turu",
+    "location": "İstanbul Boğazı",
+    "duration": "Tam gün",
+    "price": 1600,
+    "priceUnit": "per_person",
+    "rating": 4,
+    "reviewCount": 244,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-2-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-2-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-2-3/800/600"
+    ],
+    "description": "Prens Adaları Tekne Turu: İstanbul Boğazı çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-3",
+    "slug": "bogaz-da-aksam-yemekli-tur",
+    "name": "Boğaz’da Akşam Yemekli Tur",
+    "location": "İstanbul Boğazı",
+    "duration": "3 saat",
+    "price": 1650,
+    "priceUnit": "per_person",
+    "rating": 4.8,
+    "reviewCount": 451,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-3-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-3-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-3-3/800/600"
+    ],
+    "description": "Boğaz’da Akşam Yemekli Tur: İstanbul Boğazı çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-4",
+    "slug": "bodrum-koylari-gunluk-tur",
+    "name": "Bodrum Koyları Günlük Tur",
+    "location": "Bodrum",
+    "duration": "Tam gün",
+    "price": 3350,
+    "priceUnit": "per_person",
+    "rating": 4.7,
+    "reviewCount": 492,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-4-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-4-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-4-3/800/600"
+    ],
+    "description": "Bodrum Koyları Günlük Tur: Bodrum çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": false
+  },
+  {
+    "id": "tour-5",
+    "slug": "kara-ada-sicak-su-turu",
+    "name": "Kara Ada Sıcak Su Turu",
+    "location": "Bodrum",
+    "duration": "6 saat",
+    "price": 600,
+    "priceUnit": "per_person",
+    "rating": 5,
+    "reviewCount": 310,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-5-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-5-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-5-3/800/600"
+    ],
+    "description": "Kara Ada Sıcak Su Turu: Bodrum çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-6",
+    "slug": "marmaris-koylari-turu",
+    "name": "Marmaris Koyları Turu",
+    "location": "Marmaris",
+    "duration": "Tam gün",
+    "price": 2600,
+    "priceUnit": "per_person",
+    "rating": 4.9,
+    "reviewCount": 518,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-6-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-6-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-6-3/800/600"
+    ],
+    "description": "Marmaris Koyları Turu: Marmaris çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-7",
+    "slug": "fethiye-12-adalar-turu",
+    "name": "Fethiye 12 Adalar Turu",
+    "location": "Fethiye",
+    "duration": "Tam gün",
+    "price": 2900,
+    "priceUnit": "per_person",
+    "rating": 4.5,
+    "reviewCount": 21,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-7-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-7-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-7-3/800/600"
+    ],
+    "description": "Fethiye 12 Adalar Turu: Fethiye çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-8",
+    "slug": "oludeniz-ve-kelebekler-vadisi",
+    "name": "Ölüdeniz ve Kelebekler Vadisi",
+    "location": "Fethiye",
+    "duration": "7 saat",
+    "price": 450,
+    "priceUnit": "per_person",
+    "rating": 4.4,
+    "reviewCount": 540,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-8-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-8-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-8-3/800/600"
+    ],
+    "description": "Ölüdeniz ve Kelebekler Vadisi: Fethiye çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-9",
+    "slug": "kemer-korsan-teknesi-turu",
+    "name": "Kemer Korsan Teknesi Turu",
+    "location": "Kemer",
+    "duration": "6 saat",
+    "price": 2150,
+    "priceUnit": "per_person",
+    "rating": 4.1,
+    "reviewCount": 168,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-9-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-9-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-9-3/800/600"
+    ],
+    "description": "Kemer Korsan Teknesi Turu: Kemer çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": false
+  },
+  {
+    "id": "tour-10",
+    "slug": "antalya-duden-selalesi-turu",
+    "name": "Antalya Düden Şelalesi Turu",
+    "location": "Antalya",
+    "duration": "3 saat",
+    "price": 2400,
+    "priceUnit": "per_person",
+    "rating": 4,
+    "reviewCount": 203,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-10-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-10-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-10-3/800/600"
+    ],
+    "description": "Antalya Düden Şelalesi Turu: Antalya çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": false
+  },
+  {
+    "id": "tour-11",
+    "slug": "kekova-batik-sehir-turu",
+    "name": "Kekova Batık Şehir Turu",
+    "location": "Kaş",
+    "duration": "Tam gün",
+    "price": 2300,
+    "priceUnit": "per_person",
+    "rating": 4.6,
+    "reviewCount": 594,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-11-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-11-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-11-3/800/600"
+    ],
+    "description": "Kekova Batık Şehir Turu: Kaş çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-12",
+    "slug": "cesme-esek-adasi-turu",
+    "name": "Çeşme Eşek Adası Turu",
+    "location": "Çeşme",
+    "duration": "Tam gün",
+    "price": 1600,
+    "priceUnit": "per_person",
+    "rating": 4.9,
+    "reviewCount": 249,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-12-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-12-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-12-3/800/600"
+    ],
+    "description": "Çeşme Eşek Adası Turu: Çeşme çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-13",
+    "slug": "alacati-gun-batimi-yelken-turu",
+    "name": "Alaçatı Gün Batımı Yelken Turu",
+    "location": "Alaçatı",
+    "duration": "3 saat",
+    "price": 2900,
+    "priceUnit": "per_person",
+    "rating": 4.9,
+    "reviewCount": 317,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-13-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-13-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-13-3/800/600"
+    ],
+    "description": "Alaçatı Gün Batımı Yelken Turu: Alaçatı çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": false
+  },
+  {
+    "id": "tour-14",
+    "slug": "gocek-12-adalar-turu",
+    "name": "Göcek 12 Adalar Turu",
+    "location": "Göcek",
+    "duration": "Tam gün",
+    "price": 2000,
+    "priceUnit": "per_person",
+    "rating": 4.3,
+    "reviewCount": 382,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-14-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-14-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-14-3/800/600"
+    ],
+    "description": "Göcek 12 Adalar Turu: Göcek çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-15",
+    "slug": "datca-knidos-turu",
+    "name": "Datça Knidos Turu",
+    "location": "Datça",
+    "duration": "Tam gün",
+    "price": 3400,
+    "priceUnit": "per_person",
+    "rating": 4.3,
+    "reviewCount": 150,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-15-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-15-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-15-3/800/600"
+    ],
+    "description": "Datça Knidos Turu: Datça çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": false
+  },
+  {
+    "id": "tour-16",
+    "slug": "ayvalik-cunda-adalari-turu",
+    "name": "Ayvalık Cunda Adaları Turu",
+    "location": "Ayvalık",
+    "duration": "6 saat",
+    "price": 1850,
+    "priceUnit": "per_person",
+    "rating": 4.1,
+    "reviewCount": 430,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-16-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-16-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-16-3/800/600"
+    ],
+    "description": "Ayvalık Cunda Adaları Turu: Ayvalık çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-17",
+    "slug": "bodrum-balik-avi-turu",
+    "name": "Bodrum Balık Avı Turu",
+    "location": "Bodrum",
+    "duration": "4 saat",
+    "price": 1300,
+    "priceUnit": "per_person",
+    "rating": 4.7,
+    "reviewCount": 321,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-17-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-17-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-17-3/800/600"
+    ],
+    "description": "Bodrum Balık Avı Turu: Bodrum çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-18",
+    "slug": "marmaris-aksam-partisi-teknesi",
+    "name": "Marmaris Akşam Partisi Teknesi",
+    "location": "Marmaris",
+    "duration": "4 saat",
+    "price": 1900,
+    "priceUnit": "per_person",
+    "rating": 4.8,
+    "reviewCount": 54,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-18-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-18-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-18-3/800/600"
+    ],
+    "description": "Marmaris Akşam Partisi Teknesi: Marmaris çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": false
+  },
+  {
+    "id": "tour-19",
+    "slug": "kas-dalis-ve-snorkel-turu",
+    "name": "Kaş Dalış ve Şnorkel Turu",
+    "location": "Kaş",
+    "duration": "6 saat",
+    "price": 2750,
+    "priceUnit": "per_person",
+    "rating": 4.2,
+    "reviewCount": 212,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-19-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-19-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-19-3/800/600"
+    ],
+    "description": "Kaş Dalış ve Şnorkel Turu: Kaş çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": true
+  },
+  {
+    "id": "tour-20",
+    "slug": "mavi-yolculuk-gocek-fethiye",
+    "name": "Mavi Yolculuk Göcek–Fethiye",
+    "location": "Göcek",
+    "duration": "4 gün",
+    "price": 1800,
+    "priceUnit": "per_person",
+    "rating": 4.7,
+    "reviewCount": 571,
+    "images": [
+      "https://picsum.photos/seed/teknevia-tour-20-1/800/600",
+      "https://picsum.photos/seed/teknevia-tour-20-2/800/600",
+      "https://picsum.photos/seed/teknevia-tour-20-3/800/600"
+    ],
+    "description": "Mavi Yolculuk Göcek–Fethiye: Göcek çevresinde rehber eşliğinde, öğle yemeği ve yüzme molaları dahil keyifli bir tur.",
+    "isInstantBookable": false
+  }
+]

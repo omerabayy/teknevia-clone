@@ -1,0 +1,82 @@
+[
+  {
+    "id": "brand-1",
+    "name": "Mavi Dalga Yatçılık",
+    "slug": "mavi-dalga-yatcilik",
+    "logo": "https://picsum.photos/seed/teknevia-brand-1/200/200",
+    "description": "Mavi Dalga Yatçılık, Bodrum merkezli; deneyimli kaptanları ve bakımlı filosuyla misafirlerine güvenli ve keyifli bir deniz deneyimi sunar.",
+    "boatCount": 6,
+    "rating": 4.6,
+    "location": "Bodrum"
+  },
+  {
+    "id": "brand-2",
+    "name": "Boğaziçi Marine",
+    "slug": "bogazici-marine",
+    "logo": "https://picsum.photos/seed/teknevia-brand-2/200/200",
+    "description": "Boğaziçi Marine, İstanbul Boğazı merkezli; deneyimli kaptanları ve bakımlı filosuyla misafirlerine güvenli ve keyifli bir deniz deneyimi sunar.",
+    "boatCount": 15,
+    "rating": 4.3,
+    "location": "İstanbul Boğazı"
+  },
+  {
+    "id": "brand-3",
+    "name": "Ege Rüzgârı Charter",
+    "slug": "ege-ruzg-ri-charter",
+    "logo": "https://picsum.photos/seed/teknevia-brand-3/200/200",
+    "description": "Ege Rüzgârı Charter, Çeşme merkezli; deneyimli kaptanları ve bakımlı filosuyla misafirlerine güvenli ve keyifli bir deniz deneyimi sunar.",
+    "boatCount": 11,
+    "rating": 4.3,
+    "location": "Çeşme"
+  },
+  {
+    "id": "brand-4",
+    "name": "Likya Yachting",
+    "slug": "likya-yachting",
+    "logo": "https://picsum.photos/seed/teknevia-brand-4/200/200",
+    "description": "Likya Yachting, Fethiye merkezli; deneyimli kaptanları ve bakımlı filosuyla misafirlerine güvenli ve keyifli bir deniz deneyimi sunar.",
+    "boatCount": 15,
+    "rating": 4.5,
+    "location": "Fethiye"
+  },
+  {
+    "id": "brand-5",
+    "name": "Akdeniz Gulet",
+    "slug": "akdeniz-gulet",
+    "logo": "https://picsum.photos/seed/teknevia-brand-5/200/200",
+    "description": "Akdeniz Gulet, Antalya merkezli; deneyimli kaptanları ve bakımlı filosuyla misafirlerine güvenli ve keyifli bir deniz deneyimi sunar.",
+    "boatCount": 14,
+    "rating": 4.4,
+    "location": "Antalya"
+  },
+  {
+    "id": "brand-6",
+    "name": "Göcek Sail Co.",
+    "slug": "gocek-sail-co",
+    "logo": "https://picsum.photos/seed/teknevia-brand-6/200/200",
+    "description": "Göcek Sail Co., Göcek merkezli; deneyimli kaptanları ve bakımlı filosuyla misafirlerine güvenli ve keyifli bir deniz deneyimi sunar.",
+    "boatCount": 11,
+    "rating": 4.4,
+    "location": "Göcek"
+  },
+  {
+    "id": "brand-7",
+    "name": "Marmaris Blue",
+    "slug": "marmaris-blue",
+    "logo": "https://picsum.photos/seed/teknevia-brand-7/200/200",
+    "description": "Marmaris Blue, Marmaris merkezli; deneyimli kaptanları ve bakımlı filosuyla misafirlerine güvenli ve keyifli bir deniz deneyimi sunar.",
+    "boatCount": 12,
+    "rating": 4.2,
+    "location": "Marmaris"
+  },
+  {
+    "id": "brand-8",
+    "name": "Alaçatı Surf & Sail",
+    "slug": "alacati-surf-sail",
+    "logo": "https://picsum.photos/seed/teknevia-brand-8/200/200",
+    "description": "Alaçatı Surf & Sail, Alaçatı merkezli; deneyimli kaptanları ve bakımlı filosuyla misafirlerine güvenli ve keyifli bir deniz deneyimi sunar.",
+    "boatCount": 16,
+    "rating": 4.5,
+    "location": "Alaçatı"
+  }
+]

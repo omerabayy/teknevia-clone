@@ -1,0 +1,3683 @@
+[
+  {
+    "id": "rev-1",
+    "boatId": "boat-1",
+    "userId": "user-19",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-06-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-2",
+    "boatId": "boat-1",
+    "userId": "user-11",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-11-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-3",
+    "boatId": "boat-1",
+    "userId": "user-27",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-4",
+    "boatId": "boat-1",
+    "userId": "user-31",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-5",
+    "boatId": "boat-1",
+    "userId": "user-40",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-06-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-6",
+    "boatId": "boat-2",
+    "userId": "user-11",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-02-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-7",
+    "boatId": "boat-2",
+    "userId": "user-16",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-04-17T00:00:00.000Z"
+  },
+  {
+    "id": "rev-8",
+    "boatId": "boat-3",
+    "userId": "user-19",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-03-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-9",
+    "boatId": "boat-3",
+    "userId": "user-4",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-06-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-10",
+    "boatId": "boat-3",
+    "userId": "user-8",
+    "userName": "Mehmet K.",
+    "rating": 3,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-10-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-11",
+    "boatId": "boat-3",
+    "userId": "user-18",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-12",
+    "boatId": "boat-3",
+    "userId": "user-10",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-10-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-13",
+    "boatId": "boat-3",
+    "userId": "user-15",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-02-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-14",
+    "boatId": "boat-4",
+    "userId": "user-19",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-10-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-15",
+    "boatId": "boat-4",
+    "userId": "user-36",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-16",
+    "boatId": "boat-4",
+    "userId": "user-34",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-17",
+    "boatId": "boat-4",
+    "userId": "user-2",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-02-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-18",
+    "boatId": "boat-5",
+    "userId": "user-25",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-02-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-19",
+    "boatId": "boat-5",
+    "userId": "user-34",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-20",
+    "boatId": "boat-5",
+    "userId": "user-42",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-04-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-21",
+    "boatId": "boat-5",
+    "userId": "user-39",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-11-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-22",
+    "boatId": "boat-5",
+    "userId": "user-23",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-02-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-23",
+    "boatId": "boat-5",
+    "userId": "user-48",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-24",
+    "boatId": "boat-6",
+    "userId": "user-34",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-02-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-25",
+    "boatId": "boat-6",
+    "userId": "user-21",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-08-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-26",
+    "boatId": "boat-6",
+    "userId": "user-14",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-07-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-27",
+    "boatId": "boat-7",
+    "userId": "user-45",
+    "userName": "Ozan E.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-28",
+    "boatId": "boat-7",
+    "userId": "user-15",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-09-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-29",
+    "boatId": "boat-7",
+    "userId": "user-15",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-05-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-30",
+    "boatId": "boat-7",
+    "userId": "user-16",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-31",
+    "boatId": "boat-7",
+    "userId": "user-39",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-32",
+    "boatId": "boat-7",
+    "userId": "user-20",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-11-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-33",
+    "boatId": "boat-8",
+    "userId": "user-23",
+    "userName": "Elif S.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-01-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-34",
+    "boatId": "boat-8",
+    "userId": "user-23",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-01-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-35",
+    "boatId": "boat-8",
+    "userId": "user-27",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-08-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-36",
+    "boatId": "boat-8",
+    "userId": "user-1",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-03-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-37",
+    "boatId": "boat-8",
+    "userId": "user-3",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-04-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-38",
+    "boatId": "boat-8",
+    "userId": "user-25",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-09-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-39",
+    "boatId": "boat-9",
+    "userId": "user-24",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-03-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-40",
+    "boatId": "boat-9",
+    "userId": "user-24",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-01-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-41",
+    "boatId": "boat-9",
+    "userId": "user-40",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-09-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-42",
+    "boatId": "boat-9",
+    "userId": "user-13",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-08-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-43",
+    "boatId": "boat-9",
+    "userId": "user-44",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-02-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-44",
+    "boatId": "boat-9",
+    "userId": "user-43",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-08-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-45",
+    "boatId": "boat-10",
+    "userId": "user-42",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-03-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-46",
+    "boatId": "boat-10",
+    "userId": "user-49",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-02-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-47",
+    "boatId": "boat-10",
+    "userId": "user-42",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-01-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-48",
+    "boatId": "boat-11",
+    "userId": "user-33",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-02-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-49",
+    "boatId": "boat-11",
+    "userId": "user-25",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-07-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-50",
+    "boatId": "boat-11",
+    "userId": "user-5",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-08-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-51",
+    "boatId": "boat-11",
+    "userId": "user-8",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-05-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-52",
+    "boatId": "boat-12",
+    "userId": "user-33",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-53",
+    "boatId": "boat-12",
+    "userId": "user-9",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-02-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-54",
+    "boatId": "boat-12",
+    "userId": "user-49",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-09-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-55",
+    "boatId": "boat-12",
+    "userId": "user-4",
+    "userName": "Mehmet K.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-56",
+    "boatId": "boat-13",
+    "userId": "user-41",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-11-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-57",
+    "boatId": "boat-13",
+    "userId": "user-43",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-09-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-58",
+    "boatId": "boat-14",
+    "userId": "user-31",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-04-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-59",
+    "boatId": "boat-14",
+    "userId": "user-15",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-10-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-60",
+    "boatId": "boat-14",
+    "userId": "user-9",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-03-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-61",
+    "boatId": "boat-15",
+    "userId": "user-32",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-04-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-62",
+    "boatId": "boat-15",
+    "userId": "user-9",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-02-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-63",
+    "boatId": "boat-15",
+    "userId": "user-15",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-04-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-64",
+    "boatId": "boat-15",
+    "userId": "user-30",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-06-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-65",
+    "boatId": "boat-15",
+    "userId": "user-10",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-09-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-66",
+    "boatId": "boat-16",
+    "userId": "user-36",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-08-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-67",
+    "boatId": "boat-16",
+    "userId": "user-3",
+    "userName": "Ayşe Y.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-10-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-68",
+    "boatId": "boat-16",
+    "userId": "user-18",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-03-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-69",
+    "boatId": "boat-16",
+    "userId": "user-45",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-07-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-70",
+    "boatId": "boat-17",
+    "userId": "user-17",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-71",
+    "boatId": "boat-17",
+    "userId": "user-9",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-06-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-72",
+    "boatId": "boat-18",
+    "userId": "user-36",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-06-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-73",
+    "boatId": "boat-18",
+    "userId": "user-17",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-04-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-74",
+    "boatId": "boat-18",
+    "userId": "user-4",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-04-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-75",
+    "boatId": "boat-18",
+    "userId": "user-26",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-76",
+    "boatId": "boat-18",
+    "userId": "user-35",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-07-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-77",
+    "boatId": "boat-18",
+    "userId": "user-4",
+    "userName": "Ayşe Y.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-78",
+    "boatId": "boat-19",
+    "userId": "user-18",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-10-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-79",
+    "boatId": "boat-19",
+    "userId": "user-31",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-06-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-80",
+    "boatId": "boat-20",
+    "userId": "user-46",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-03-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-81",
+    "boatId": "boat-20",
+    "userId": "user-41",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-01-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-82",
+    "boatId": "boat-20",
+    "userId": "user-35",
+    "userName": "Mehmet K.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-07-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-83",
+    "boatId": "boat-20",
+    "userId": "user-14",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-05-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-84",
+    "boatId": "boat-20",
+    "userId": "user-1",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-11-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-85",
+    "boatId": "boat-20",
+    "userId": "user-3",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-03-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-86",
+    "boatId": "boat-21",
+    "userId": "user-3",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-03-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-87",
+    "boatId": "boat-21",
+    "userId": "user-16",
+    "userName": "Ozan E.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-88",
+    "boatId": "boat-21",
+    "userId": "user-14",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-03-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-89",
+    "boatId": "boat-21",
+    "userId": "user-8",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-04-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-90",
+    "boatId": "boat-22",
+    "userId": "user-48",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-91",
+    "boatId": "boat-22",
+    "userId": "user-13",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-10-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-92",
+    "boatId": "boat-23",
+    "userId": "user-1",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-09-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-93",
+    "boatId": "boat-23",
+    "userId": "user-4",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-03-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-94",
+    "boatId": "boat-23",
+    "userId": "user-15",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-95",
+    "boatId": "boat-23",
+    "userId": "user-21",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-06-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-96",
+    "boatId": "boat-23",
+    "userId": "user-11",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-11-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-97",
+    "boatId": "boat-23",
+    "userId": "user-1",
+    "userName": "Ece Ş.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-98",
+    "boatId": "boat-24",
+    "userId": "user-33",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-99",
+    "boatId": "boat-24",
+    "userId": "user-22",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-100",
+    "boatId": "boat-24",
+    "userId": "user-30",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-03-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-101",
+    "boatId": "boat-24",
+    "userId": "user-22",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-09-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-102",
+    "boatId": "boat-24",
+    "userId": "user-50",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-07-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-103",
+    "boatId": "boat-24",
+    "userId": "user-13",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-08-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-104",
+    "boatId": "boat-25",
+    "userId": "user-17",
+    "userName": "Elif S.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-08-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-105",
+    "boatId": "boat-25",
+    "userId": "user-19",
+    "userName": "Ayşe Y.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-106",
+    "boatId": "boat-25",
+    "userId": "user-18",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-107",
+    "boatId": "boat-26",
+    "userId": "user-33",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-02-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-108",
+    "boatId": "boat-26",
+    "userId": "user-31",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-10-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-109",
+    "boatId": "boat-26",
+    "userId": "user-40",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-06-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-110",
+    "boatId": "boat-27",
+    "userId": "user-21",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-111",
+    "boatId": "boat-27",
+    "userId": "user-9",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-05-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-112",
+    "boatId": "boat-27",
+    "userId": "user-24",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-11-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-113",
+    "boatId": "boat-27",
+    "userId": "user-9",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-01-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-114",
+    "boatId": "boat-27",
+    "userId": "user-30",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-115",
+    "boatId": "boat-27",
+    "userId": "user-45",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-02-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-116",
+    "boatId": "boat-28",
+    "userId": "user-33",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-09-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-117",
+    "boatId": "boat-28",
+    "userId": "user-11",
+    "userName": "Ayşe Y.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-03-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-118",
+    "boatId": "boat-28",
+    "userId": "user-37",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-119",
+    "boatId": "boat-29",
+    "userId": "user-3",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-02-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-120",
+    "boatId": "boat-29",
+    "userId": "user-9",
+    "userName": "Ozan E.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-01-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-121",
+    "boatId": "boat-29",
+    "userId": "user-22",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-06-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-122",
+    "boatId": "boat-29",
+    "userId": "user-16",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-11-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-123",
+    "boatId": "boat-29",
+    "userId": "user-17",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-124",
+    "boatId": "boat-30",
+    "userId": "user-21",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-11-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-125",
+    "boatId": "boat-30",
+    "userId": "user-17",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-11-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-126",
+    "boatId": "boat-30",
+    "userId": "user-40",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-06-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-127",
+    "boatId": "boat-30",
+    "userId": "user-3",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-11-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-128",
+    "boatId": "boat-30",
+    "userId": "user-40",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-01-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-129",
+    "boatId": "boat-30",
+    "userId": "user-18",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-07-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-130",
+    "boatId": "boat-31",
+    "userId": "user-50",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-131",
+    "boatId": "boat-31",
+    "userId": "user-35",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-05-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-132",
+    "boatId": "boat-31",
+    "userId": "user-29",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-08-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-133",
+    "boatId": "boat-32",
+    "userId": "user-16",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-09-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-134",
+    "boatId": "boat-32",
+    "userId": "user-47",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-07-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-135",
+    "boatId": "boat-32",
+    "userId": "user-5",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-01-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-136",
+    "boatId": "boat-32",
+    "userId": "user-27",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-06-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-137",
+    "boatId": "boat-32",
+    "userId": "user-49",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-08-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-138",
+    "boatId": "boat-33",
+    "userId": "user-32",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-11-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-139",
+    "boatId": "boat-33",
+    "userId": "user-16",
+    "userName": "Elif S.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-140",
+    "boatId": "boat-33",
+    "userId": "user-12",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-07-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-141",
+    "boatId": "boat-33",
+    "userId": "user-27",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-08-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-142",
+    "boatId": "boat-33",
+    "userId": "user-1",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-10-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-143",
+    "boatId": "boat-34",
+    "userId": "user-1",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-06-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-144",
+    "boatId": "boat-34",
+    "userId": "user-30",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-06-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-145",
+    "boatId": "boat-34",
+    "userId": "user-13",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-01-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-146",
+    "boatId": "boat-34",
+    "userId": "user-2",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-02-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-147",
+    "boatId": "boat-34",
+    "userId": "user-6",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-148",
+    "boatId": "boat-34",
+    "userId": "user-31",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-04-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-149",
+    "boatId": "boat-35",
+    "userId": "user-45",
+    "userName": "Ece Ş.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-08-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-150",
+    "boatId": "boat-35",
+    "userId": "user-9",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-02-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-151",
+    "boatId": "boat-35",
+    "userId": "user-42",
+    "userName": "Mehmet K.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-02-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-152",
+    "boatId": "boat-35",
+    "userId": "user-42",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-08-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-153",
+    "boatId": "boat-36",
+    "userId": "user-6",
+    "userName": "Ece Ş.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-10-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-154",
+    "boatId": "boat-36",
+    "userId": "user-2",
+    "userName": "Ece Ş.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-155",
+    "boatId": "boat-36",
+    "userId": "user-48",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-10-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-156",
+    "boatId": "boat-37",
+    "userId": "user-42",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-157",
+    "boatId": "boat-37",
+    "userId": "user-10",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-07-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-158",
+    "boatId": "boat-37",
+    "userId": "user-46",
+    "userName": "Mehmet K.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-04-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-159",
+    "boatId": "boat-37",
+    "userId": "user-28",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-04-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-160",
+    "boatId": "boat-38",
+    "userId": "user-17",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-06-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-161",
+    "boatId": "boat-38",
+    "userId": "user-38",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-10-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-162",
+    "boatId": "boat-38",
+    "userId": "user-23",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-06-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-163",
+    "boatId": "boat-38",
+    "userId": "user-35",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-01-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-164",
+    "boatId": "boat-39",
+    "userId": "user-45",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-07-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-165",
+    "boatId": "boat-39",
+    "userId": "user-36",
+    "userName": "Ece Ş.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-166",
+    "boatId": "boat-39",
+    "userId": "user-3",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-08-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-167",
+    "boatId": "boat-39",
+    "userId": "user-17",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-03-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-168",
+    "boatId": "boat-40",
+    "userId": "user-43",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-169",
+    "boatId": "boat-40",
+    "userId": "user-39",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-06-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-170",
+    "boatId": "boat-40",
+    "userId": "user-5",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-09-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-171",
+    "boatId": "boat-40",
+    "userId": "user-50",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-03-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-172",
+    "boatId": "boat-40",
+    "userId": "user-37",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-03-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-173",
+    "boatId": "boat-40",
+    "userId": "user-2",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-174",
+    "boatId": "boat-41",
+    "userId": "user-18",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-06-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-175",
+    "boatId": "boat-41",
+    "userId": "user-41",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-02-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-176",
+    "boatId": "boat-41",
+    "userId": "user-48",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-11-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-177",
+    "boatId": "boat-41",
+    "userId": "user-47",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-09-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-178",
+    "boatId": "boat-42",
+    "userId": "user-20",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-03-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-179",
+    "boatId": "boat-42",
+    "userId": "user-44",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-180",
+    "boatId": "boat-42",
+    "userId": "user-31",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-08-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-181",
+    "boatId": "boat-42",
+    "userId": "user-31",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-182",
+    "boatId": "boat-42",
+    "userId": "user-33",
+    "userName": "Ozan E.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-08-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-183",
+    "boatId": "boat-42",
+    "userId": "user-39",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-184",
+    "boatId": "boat-43",
+    "userId": "user-12",
+    "userName": "Elif S.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-05-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-185",
+    "boatId": "boat-43",
+    "userId": "user-25",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-08-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-186",
+    "boatId": "boat-43",
+    "userId": "user-44",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-187",
+    "boatId": "boat-43",
+    "userId": "user-6",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-04-17T00:00:00.000Z"
+  },
+  {
+    "id": "rev-188",
+    "boatId": "boat-43",
+    "userId": "user-33",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-05-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-189",
+    "boatId": "boat-43",
+    "userId": "user-38",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-06-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-190",
+    "boatId": "boat-44",
+    "userId": "user-32",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-01-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-191",
+    "boatId": "boat-44",
+    "userId": "user-26",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-05-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-192",
+    "boatId": "boat-44",
+    "userId": "user-42",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-10-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-193",
+    "boatId": "boat-45",
+    "userId": "user-1",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-08-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-194",
+    "boatId": "boat-45",
+    "userId": "user-1",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-11-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-195",
+    "boatId": "boat-45",
+    "userId": "user-41",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-196",
+    "boatId": "boat-46",
+    "userId": "user-39",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-02-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-197",
+    "boatId": "boat-46",
+    "userId": "user-41",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-11-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-198",
+    "boatId": "boat-47",
+    "userId": "user-7",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-04-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-199",
+    "boatId": "boat-47",
+    "userId": "user-46",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-10-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-200",
+    "boatId": "boat-47",
+    "userId": "user-22",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-03-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-201",
+    "boatId": "boat-47",
+    "userId": "user-40",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-05-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-202",
+    "boatId": "boat-47",
+    "userId": "user-21",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-10-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-203",
+    "boatId": "boat-48",
+    "userId": "user-18",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-204",
+    "boatId": "boat-48",
+    "userId": "user-23",
+    "userName": "Mehmet K.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-10-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-205",
+    "boatId": "boat-48",
+    "userId": "user-29",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-206",
+    "boatId": "boat-48",
+    "userId": "user-15",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-09-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-207",
+    "boatId": "boat-48",
+    "userId": "user-29",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-04-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-208",
+    "boatId": "boat-48",
+    "userId": "user-8",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-01-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-209",
+    "boatId": "boat-49",
+    "userId": "user-5",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-01-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-210",
+    "boatId": "boat-49",
+    "userId": "user-44",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-11-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-211",
+    "boatId": "boat-50",
+    "userId": "user-45",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-06-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-212",
+    "boatId": "boat-50",
+    "userId": "user-39",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-05-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-213",
+    "boatId": "boat-50",
+    "userId": "user-49",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-10-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-214",
+    "boatId": "boat-50",
+    "userId": "user-46",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-08-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-215",
+    "boatId": "boat-51",
+    "userId": "user-9",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-08-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-216",
+    "boatId": "boat-51",
+    "userId": "user-8",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-09-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-217",
+    "boatId": "boat-52",
+    "userId": "user-1",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-218",
+    "boatId": "boat-52",
+    "userId": "user-12",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-10-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-219",
+    "boatId": "boat-52",
+    "userId": "user-44",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-09-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-220",
+    "boatId": "boat-52",
+    "userId": "user-29",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-04-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-221",
+    "boatId": "boat-53",
+    "userId": "user-3",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-222",
+    "boatId": "boat-53",
+    "userId": "user-45",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-03-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-223",
+    "boatId": "boat-53",
+    "userId": "user-44",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-224",
+    "boatId": "boat-53",
+    "userId": "user-9",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-225",
+    "boatId": "boat-53",
+    "userId": "user-50",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-11-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-226",
+    "boatId": "boat-53",
+    "userId": "user-34",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-05-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-227",
+    "boatId": "boat-54",
+    "userId": "user-29",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-03-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-228",
+    "boatId": "boat-54",
+    "userId": "user-38",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-08-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-229",
+    "boatId": "boat-54",
+    "userId": "user-40",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-09-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-230",
+    "boatId": "boat-54",
+    "userId": "user-25",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-08-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-231",
+    "boatId": "boat-54",
+    "userId": "user-42",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-11-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-232",
+    "boatId": "boat-54",
+    "userId": "user-12",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-02-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-233",
+    "boatId": "boat-55",
+    "userId": "user-15",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-01-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-234",
+    "boatId": "boat-55",
+    "userId": "user-34",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-11-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-235",
+    "boatId": "boat-56",
+    "userId": "user-15",
+    "userName": "Ece Ş.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-11-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-236",
+    "boatId": "boat-56",
+    "userId": "user-41",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-237",
+    "boatId": "boat-56",
+    "userId": "user-2",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-238",
+    "boatId": "boat-56",
+    "userId": "user-49",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-01-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-239",
+    "boatId": "boat-56",
+    "userId": "user-7",
+    "userName": "Ayşe Y.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-08-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-240",
+    "boatId": "boat-57",
+    "userId": "user-6",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-08-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-241",
+    "boatId": "boat-57",
+    "userId": "user-19",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-02-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-242",
+    "boatId": "boat-57",
+    "userId": "user-28",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-09-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-243",
+    "boatId": "boat-58",
+    "userId": "user-30",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-03-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-244",
+    "boatId": "boat-58",
+    "userId": "user-29",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-245",
+    "boatId": "boat-59",
+    "userId": "user-46",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-05-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-246",
+    "boatId": "boat-59",
+    "userId": "user-37",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-06-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-247",
+    "boatId": "boat-59",
+    "userId": "user-13",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-06-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-248",
+    "boatId": "boat-60",
+    "userId": "user-21",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-06-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-249",
+    "boatId": "boat-60",
+    "userId": "user-29",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-250",
+    "boatId": "boat-60",
+    "userId": "user-32",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-05-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-251",
+    "boatId": "boat-60",
+    "userId": "user-6",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-08-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-252",
+    "boatId": "boat-61",
+    "userId": "user-37",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-10-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-253",
+    "boatId": "boat-61",
+    "userId": "user-32",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-04-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-254",
+    "boatId": "boat-61",
+    "userId": "user-28",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-09-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-255",
+    "boatId": "boat-62",
+    "userId": "user-36",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-256",
+    "boatId": "boat-62",
+    "userId": "user-35",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-257",
+    "boatId": "boat-62",
+    "userId": "user-38",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-258",
+    "boatId": "boat-62",
+    "userId": "user-38",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-08-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-259",
+    "boatId": "boat-63",
+    "userId": "user-2",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-10-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-260",
+    "boatId": "boat-63",
+    "userId": "user-11",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-03-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-261",
+    "boatId": "boat-64",
+    "userId": "user-2",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-07-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-262",
+    "boatId": "boat-64",
+    "userId": "user-6",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-263",
+    "boatId": "boat-65",
+    "userId": "user-47",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-05-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-264",
+    "boatId": "boat-65",
+    "userId": "user-28",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-265",
+    "boatId": "boat-65",
+    "userId": "user-37",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-11-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-266",
+    "boatId": "boat-65",
+    "userId": "user-13",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-06-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-267",
+    "boatId": "boat-65",
+    "userId": "user-29",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-06-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-268",
+    "boatId": "boat-66",
+    "userId": "user-14",
+    "userName": "Ozan E.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-04-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-269",
+    "boatId": "boat-66",
+    "userId": "user-35",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-270",
+    "boatId": "boat-67",
+    "userId": "user-40",
+    "userName": "Ayşe Y.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-05-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-271",
+    "boatId": "boat-67",
+    "userId": "user-21",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-03-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-272",
+    "boatId": "boat-67",
+    "userId": "user-3",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-273",
+    "boatId": "boat-67",
+    "userId": "user-43",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-274",
+    "boatId": "boat-67",
+    "userId": "user-42",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-275",
+    "boatId": "boat-67",
+    "userId": "user-41",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-09-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-276",
+    "boatId": "boat-68",
+    "userId": "user-27",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-04-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-277",
+    "boatId": "boat-68",
+    "userId": "user-48",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-10-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-278",
+    "boatId": "boat-68",
+    "userId": "user-34",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-279",
+    "boatId": "boat-68",
+    "userId": "user-17",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-02-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-280",
+    "boatId": "boat-68",
+    "userId": "user-11",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-281",
+    "boatId": "boat-68",
+    "userId": "user-2",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-282",
+    "boatId": "boat-69",
+    "userId": "user-37",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-01-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-283",
+    "boatId": "boat-69",
+    "userId": "user-36",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-11-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-284",
+    "boatId": "boat-69",
+    "userId": "user-45",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-01-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-285",
+    "boatId": "boat-69",
+    "userId": "user-9",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-05-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-286",
+    "boatId": "boat-70",
+    "userId": "user-9",
+    "userName": "Mehmet K.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-06-17T00:00:00.000Z"
+  },
+  {
+    "id": "rev-287",
+    "boatId": "boat-70",
+    "userId": "user-17",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-09-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-288",
+    "boatId": "boat-70",
+    "userId": "user-10",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-07-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-289",
+    "boatId": "boat-71",
+    "userId": "user-8",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-02-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-290",
+    "boatId": "boat-71",
+    "userId": "user-31",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-07-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-291",
+    "boatId": "boat-71",
+    "userId": "user-20",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-04-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-292",
+    "boatId": "boat-71",
+    "userId": "user-19",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-05-27T00:00:00.000Z"
+  },
+  {
+    "id": "rev-293",
+    "boatId": "boat-71",
+    "userId": "user-17",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-08-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-294",
+    "boatId": "boat-72",
+    "userId": "user-42",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-295",
+    "boatId": "boat-72",
+    "userId": "user-14",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-01-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-296",
+    "boatId": "boat-72",
+    "userId": "user-49",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-05-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-297",
+    "boatId": "boat-72",
+    "userId": "user-4",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-298",
+    "boatId": "boat-72",
+    "userId": "user-19",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-10-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-299",
+    "boatId": "boat-72",
+    "userId": "user-23",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-02-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-300",
+    "boatId": "boat-73",
+    "userId": "user-27",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-10-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-301",
+    "boatId": "boat-73",
+    "userId": "user-34",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-11-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-302",
+    "boatId": "boat-73",
+    "userId": "user-24",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-03-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-303",
+    "boatId": "boat-73",
+    "userId": "user-30",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-10-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-304",
+    "boatId": "boat-74",
+    "userId": "user-34",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-09-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-305",
+    "boatId": "boat-74",
+    "userId": "user-21",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-306",
+    "boatId": "boat-74",
+    "userId": "user-6",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-07-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-307",
+    "boatId": "boat-74",
+    "userId": "user-47",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-308",
+    "boatId": "boat-74",
+    "userId": "user-36",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-309",
+    "boatId": "boat-75",
+    "userId": "user-47",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-09-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-310",
+    "boatId": "boat-75",
+    "userId": "user-41",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-07-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-311",
+    "boatId": "boat-75",
+    "userId": "user-2",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-07-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-312",
+    "boatId": "boat-75",
+    "userId": "user-38",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-04-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-313",
+    "boatId": "boat-75",
+    "userId": "user-12",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-08-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-314",
+    "boatId": "boat-76",
+    "userId": "user-36",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-08-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-315",
+    "boatId": "boat-76",
+    "userId": "user-12",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-316",
+    "boatId": "boat-76",
+    "userId": "user-46",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-10-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-317",
+    "boatId": "boat-76",
+    "userId": "user-17",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-03-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-318",
+    "boatId": "boat-76",
+    "userId": "user-36",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-10-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-319",
+    "boatId": "boat-76",
+    "userId": "user-12",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-06-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-320",
+    "boatId": "boat-77",
+    "userId": "user-17",
+    "userName": "Zeynep A.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-09-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-321",
+    "boatId": "boat-77",
+    "userId": "user-41",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-06-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-322",
+    "boatId": "boat-78",
+    "userId": "user-13",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-11-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-323",
+    "boatId": "boat-78",
+    "userId": "user-32",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-324",
+    "boatId": "boat-78",
+    "userId": "user-19",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-02-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-325",
+    "boatId": "boat-79",
+    "userId": "user-13",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-02-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-326",
+    "boatId": "boat-79",
+    "userId": "user-33",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-10-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-327",
+    "boatId": "boat-79",
+    "userId": "user-41",
+    "userName": "Elif S.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-07-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-328",
+    "boatId": "boat-79",
+    "userId": "user-27",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-09-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-329",
+    "boatId": "boat-79",
+    "userId": "user-45",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-330",
+    "boatId": "boat-79",
+    "userId": "user-17",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-07-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-331",
+    "boatId": "boat-80",
+    "userId": "user-27",
+    "userName": "Mehmet K.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-332",
+    "boatId": "boat-80",
+    "userId": "user-21",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-06-14T00:00:00.000Z"
+  },
+  {
+    "id": "rev-333",
+    "boatId": "boat-80",
+    "userId": "user-38",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-03-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-334",
+    "boatId": "boat-80",
+    "userId": "user-15",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-06-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-335",
+    "boatId": "boat-80",
+    "userId": "user-40",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-05-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-336",
+    "boatId": "boat-80",
+    "userId": "user-26",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-337",
+    "boatId": "boat-81",
+    "userId": "user-35",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-04-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-338",
+    "boatId": "boat-81",
+    "userId": "user-12",
+    "userName": "Elif S.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-01-22T00:00:00.000Z"
+  },
+  {
+    "id": "rev-339",
+    "boatId": "boat-81",
+    "userId": "user-12",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-11-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-340",
+    "boatId": "boat-81",
+    "userId": "user-44",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-07-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-341",
+    "boatId": "boat-82",
+    "userId": "user-17",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-04-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-342",
+    "boatId": "boat-82",
+    "userId": "user-15",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-01-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-343",
+    "boatId": "boat-82",
+    "userId": "user-48",
+    "userName": "Ozan E.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-03-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-344",
+    "boatId": "boat-82",
+    "userId": "user-40",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-10-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-345",
+    "boatId": "boat-82",
+    "userId": "user-10",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-11-11T00:00:00.000Z"
+  },
+  {
+    "id": "rev-346",
+    "boatId": "boat-82",
+    "userId": "user-36",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-07-17T00:00:00.000Z"
+  },
+  {
+    "id": "rev-347",
+    "boatId": "boat-83",
+    "userId": "user-50",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-08-04T00:00:00.000Z"
+  },
+  {
+    "id": "rev-348",
+    "boatId": "boat-83",
+    "userId": "user-41",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-10-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-349",
+    "boatId": "boat-83",
+    "userId": "user-3",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-07-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-350",
+    "boatId": "boat-83",
+    "userId": "user-7",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-04-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-351",
+    "boatId": "boat-84",
+    "userId": "user-48",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-06-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-352",
+    "boatId": "boat-84",
+    "userId": "user-13",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-01-20T00:00:00.000Z"
+  },
+  {
+    "id": "rev-353",
+    "boatId": "boat-84",
+    "userId": "user-1",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-354",
+    "boatId": "boat-84",
+    "userId": "user-45",
+    "userName": "Ozan E.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-05-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-355",
+    "boatId": "boat-84",
+    "userId": "user-37",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-04-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-356",
+    "boatId": "boat-85",
+    "userId": "user-26",
+    "userName": "Can D.",
+    "rating": 3,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-06-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-357",
+    "boatId": "boat-85",
+    "userId": "user-22",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-09-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-358",
+    "boatId": "boat-86",
+    "userId": "user-35",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-03-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-359",
+    "boatId": "boat-86",
+    "userId": "user-24",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-360",
+    "boatId": "boat-87",
+    "userId": "user-28",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-03-08T00:00:00.000Z"
+  },
+  {
+    "id": "rev-361",
+    "boatId": "boat-87",
+    "userId": "user-11",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-03-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-362",
+    "boatId": "boat-87",
+    "userId": "user-17",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-02-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-363",
+    "boatId": "boat-88",
+    "userId": "user-9",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-10-24T00:00:00.000Z"
+  },
+  {
+    "id": "rev-364",
+    "boatId": "boat-88",
+    "userId": "user-34",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-06-15T00:00:00.000Z"
+  },
+  {
+    "id": "rev-365",
+    "boatId": "boat-89",
+    "userId": "user-13",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-04-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-366",
+    "boatId": "boat-89",
+    "userId": "user-27",
+    "userName": "Ayşe Y.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-03-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-367",
+    "boatId": "boat-90",
+    "userId": "user-11",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-04-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-368",
+    "boatId": "boat-90",
+    "userId": "user-23",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-369",
+    "boatId": "boat-90",
+    "userId": "user-35",
+    "userName": "Burak T.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-07-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-370",
+    "boatId": "boat-90",
+    "userId": "user-47",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-07-23T00:00:00.000Z"
+  },
+  {
+    "id": "rev-371",
+    "boatId": "boat-90",
+    "userId": "user-20",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-02-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-372",
+    "boatId": "boat-90",
+    "userId": "user-26",
+    "userName": "Ece Ş.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-02-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-373",
+    "boatId": "boat-91",
+    "userId": "user-50",
+    "userName": "Selin Ö.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-04-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-374",
+    "boatId": "boat-91",
+    "userId": "user-10",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-375",
+    "boatId": "boat-91",
+    "userId": "user-13",
+    "userName": "Mehmet K.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-376",
+    "boatId": "boat-92",
+    "userId": "user-30",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-06-17T00:00:00.000Z"
+  },
+  {
+    "id": "rev-377",
+    "boatId": "boat-92",
+    "userId": "user-33",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-02-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-378",
+    "boatId": "boat-92",
+    "userId": "user-36",
+    "userName": "Emre Ç.",
+    "rating": 4,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-05-05T00:00:00.000Z"
+  },
+  {
+    "id": "rev-379",
+    "boatId": "boat-92",
+    "userId": "user-29",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-06-10T00:00:00.000Z"
+  },
+  {
+    "id": "rev-380",
+    "boatId": "boat-93",
+    "userId": "user-25",
+    "userName": "Ozan E.",
+    "rating": 4,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-09-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-381",
+    "boatId": "boat-93",
+    "userId": "user-18",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Doğum günü organizasyonumuz için kiraladık, her şey kusursuzdu!",
+    "createdAt": "2026-09-28T00:00:00.000Z"
+  },
+  {
+    "id": "rev-382",
+    "boatId": "boat-93",
+    "userId": "user-15",
+    "userName": "Selin Ö.",
+    "rating": 4,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-02-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-383",
+    "boatId": "boat-93",
+    "userId": "user-16",
+    "userName": "Ayşe Y.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-08-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-384",
+    "boatId": "boat-94",
+    "userId": "user-31",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-06-12T00:00:00.000Z"
+  },
+  {
+    "id": "rev-385",
+    "boatId": "boat-94",
+    "userId": "user-4",
+    "userName": "Elif S.",
+    "rating": 3,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-11-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-386",
+    "boatId": "boat-94",
+    "userId": "user-39",
+    "userName": "Selin Ö.",
+    "rating": 5,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-10-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-387",
+    "boatId": "boat-94",
+    "userId": "user-13",
+    "userName": "Merve B.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-01-19T00:00:00.000Z"
+  },
+  {
+    "id": "rev-388",
+    "boatId": "boat-95",
+    "userId": "user-17",
+    "userName": "Deniz G.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-04-16T00:00:00.000Z"
+  },
+  {
+    "id": "rev-389",
+    "boatId": "boat-95",
+    "userId": "user-17",
+    "userName": "Merve B.",
+    "rating": 5,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-06-18T00:00:00.000Z"
+  },
+  {
+    "id": "rev-390",
+    "boatId": "boat-96",
+    "userId": "user-31",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-11-09T00:00:00.000Z"
+  },
+  {
+    "id": "rev-391",
+    "boatId": "boat-96",
+    "userId": "user-45",
+    "userName": "Burak T.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-03-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-392",
+    "boatId": "boat-96",
+    "userId": "user-37",
+    "userName": "Deniz G.",
+    "rating": 5,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-10-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-393",
+    "boatId": "boat-96",
+    "userId": "user-49",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-09-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-394",
+    "boatId": "boat-96",
+    "userId": "user-24",
+    "userName": "Ozan E.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-13T00:00:00.000Z"
+  },
+  {
+    "id": "rev-395",
+    "boatId": "boat-96",
+    "userId": "user-19",
+    "userName": "Burak T.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-10-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-396",
+    "boatId": "boat-97",
+    "userId": "user-35",
+    "userName": "Emre Ç.",
+    "rating": 5,
+    "comment": "Evlilik teklifi için kullandık, cevap evet oldu! Teşekkürler 💍",
+    "createdAt": "2026-02-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-397",
+    "boatId": "boat-97",
+    "userId": "user-43",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-01-06T00:00:00.000Z"
+  },
+  {
+    "id": "rev-398",
+    "boatId": "boat-97",
+    "userId": "user-39",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-01-21T00:00:00.000Z"
+  },
+  {
+    "id": "rev-399",
+    "boatId": "boat-98",
+    "userId": "user-41",
+    "userName": "Merve B.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-03-02T00:00:00.000Z"
+  },
+  {
+    "id": "rev-400",
+    "boatId": "boat-98",
+    "userId": "user-1",
+    "userName": "Elif S.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-01-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-401",
+    "boatId": "boat-98",
+    "userId": "user-30",
+    "userName": "Ayşe Y.",
+    "rating": 3,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-07-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-402",
+    "boatId": "boat-99",
+    "userId": "user-12",
+    "userName": "Emre Ç.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-403",
+    "boatId": "boat-99",
+    "userId": "user-43",
+    "userName": "Ece Ş.",
+    "rating": 4,
+    "comment": "Fotoğraflardaki gibiydi, koylar muhteşemdi. İkramlar biraz daha çeşitli olabilirdi.",
+    "createdAt": "2026-02-25T00:00:00.000Z"
+  },
+  {
+    "id": "rev-404",
+    "boatId": "boat-99",
+    "userId": "user-37",
+    "userName": "Can D.",
+    "rating": 5,
+    "comment": "Çocuklarla gittik, güvenlik önlemleri çok iyiydi.",
+    "createdAt": "2026-03-07T00:00:00.000Z"
+  },
+  {
+    "id": "rev-405",
+    "boatId": "boat-99",
+    "userId": "user-30",
+    "userName": "Zeynep A.",
+    "rating": 4,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-02-03T00:00:00.000Z"
+  },
+  {
+    "id": "rev-406",
+    "boatId": "boat-100",
+    "userId": "user-17",
+    "userName": "Ozan E.",
+    "rating": 3,
+    "comment": "Fiyat/performans olarak çok iyi. Rezervasyon süreci de çok kolaydı.",
+    "createdAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "id": "rev-407",
+    "boatId": "boat-100",
+    "userId": "user-29",
+    "userName": "Deniz G.",
+    "rating": 4,
+    "comment": "Tekne biraz eskiydi ama ekip harikaydı, keyifli bir gün geçirdik.",
+    "createdAt": "2026-07-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-408",
+    "boatId": "boat-100",
+    "userId": "user-30",
+    "userName": "Can D.",
+    "rating": 4,
+    "comment": "Kaptan ve mürettebat çok ilgiliydi, tekne tertemizdi. Kesinlikle tekrar tercih ederiz.",
+    "createdAt": "2026-04-26T00:00:00.000Z"
+  },
+  {
+    "id": "rev-409",
+    "boatId": "boat-100",
+    "userId": "user-22",
+    "userName": "Zeynep A.",
+    "rating": 3,
+    "comment": "Gün batımı turu büyüleyiciydi. Herkese tavsiye ederim.",
+    "createdAt": "2026-09-23T00:00:00.000Z"
+  }
+]
